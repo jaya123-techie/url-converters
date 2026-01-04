@@ -16,9 +16,7 @@ def sample1(value):
     response = int(value)
     return f"<h1>{response}</h1>"
 
-@app.route('/<path:path_1>')
-def path_fun(path_1):
-    return f"<i><text-align:left><h1>loading {path_1}.....</h1></i>"
+@app.route('/<path:subpath>')
 
 '''
 products = {
